@@ -31,3 +31,7 @@ Xcode で `YukimachiQuanta.xcodeproj` を開いて実行する。配布用の zi
 ## ライセンス
 
 MIT License
+
+---
+
+<p align="center"><sub>POWERED BY CLAUDE CODE</sub></p>
